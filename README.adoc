@@ -1,10 +1,10 @@
 = open-terminal
-:description: Open Shell Organization terminal host -- multi-mode layouts (standalone + decoupled index) on dew/dui/pty-d/vt-d.
+:description: FreeCLI terminal host -- multi-mode layouts (standalone + decoupled index) on dew/dui/pty-d/vt-d.
 :toc: macro
 :toc-title:
 :toclevels: 2
 
-link:https://github.com/openshellorg/shell-architecture[shell-architecture]
+link:https://github.com/FreeCLI/shell-architecture[shell-architecture]
 link:docs/PRODUCT-MODEL.adoc[Product model]
 link:docs/READINESS.adoc[Readiness]
 
@@ -19,7 +19,7 @@ toc::[]
 
 == Status
 
-*Scaffold + docs + headless cell spike.* Not a Windows Terminal clone. Near-term env-refresh / host-chrome remains on the WT fork (`openshellorg/terminal`). This repo is the *greenfield D host* for multi-mode session UX.
+*Scaffold + docs + headless cell spike.* Not a Windows Terminal clone. Near-term env-refresh / host-chrome remains on the WT fork (`FreeCLI/terminal`). This repo is the *greenfield D host* for multi-mode session UX.
 
 Verdict (2026-08-28): stack is *ready to spike a pane,* *not* prime-time to replace WT.
 
@@ -45,7 +45,7 @@ Standalone (one HWND)          Decoupled index
 +----------------------+       +------------------+     +-------------+
 ----
 
-**Re-association:** sessions (or whole multi-tab UIs) may handshake with subscriber UIs -- tab array, titles, thumbnail permission; session produces thumbs, UI subscribes (v0: multiple subscribers; exclusive manager later). See link:docs/PRODUCT-MODEL.adoc[PRODUCT-MODEL.adoc] and link:https://github.com/openshellorg/shell-architecture/blob/main/docs/modules/ROOT/pages/session-association.adoc[session-association].
+**Re-association:** sessions (or whole multi-tab UIs) may handshake with subscriber UIs -- tab array, titles, thumbnail permission; session produces thumbs, UI subscribes (v0: multiple subscribers; exclusive manager later). See link:docs/PRODUCT-MODEL.adoc[PRODUCT-MODEL.adoc] and link:https://github.com/FreeCLI/shell-architecture/blob/main/docs/modules/ROOT/pages/session-association.adoc[session-association].
 
 Canonical detail: link:docs/PRODUCT-MODEL.adoc[docs/PRODUCT-MODEL.adoc].
 
@@ -69,7 +69,7 @@ Prior dlangui "window piping" implementation: *NOT FOUND* -- see link:docs/WINDO
 | App-kit (state-forms) when chrome grows
 
 | Consolas
-| Curated cell font (Open Shell / shell-architecture typography)
+| Curated cell font (Plus Shell / shell-architecture typography)
 |===
 
 == Build
@@ -92,14 +92,14 @@ Hive layout assumed:
 
 ----
 github.com/
-  openshellorg/open-terminal/        (this)
+  FreeCLI/open-terminal/             (this)
   ../dlang-supplemental/{dew,dui,vello-d,pty-d,vt-d}/
 ----
 
 == Relationship to WT fork
 
-* *Keep* `openshellorg/terminal` for near-term env-refresh + host-chrome negotiation.
-* *Grow* this repo for multi-mode multi-window UX + whole-UI scale. Migrate only when this host matches env-refresh UX and Open Shell chrome hooks.
+* *Keep* `FreeCLI/terminal` for near-term env-refresh + host-chrome negotiation.
+* *Grow* this repo for multi-mode multi-window UX + whole-UI scale. Migrate only when this host matches env-refresh UX and Plus Shell chrome hooks.
 
 == Docs
 

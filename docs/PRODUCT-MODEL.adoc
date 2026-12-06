@@ -132,8 +132,8 @@ Leave DevCentr's **project grid** in DevCentr -- do not move it into this manage
 * **Default (B):** highlight the matching project cell/tab; dull siblings; user may swap focus via the grid.
 * **Optional later (A):** visual "pipe" from manager window edge into the thumbnail/cell edge.
 
-Architecture: link:https://github.com/openshellorg/shell-architecture/blob/main/docs/modules/ROOT/pages/devcentr-terminal-manager.adoc[devcentr-terminal-manager.adoc].
-CLI icons on tab chrome: link:https://github.com/openshellorg/shell-architecture/blob/main/docs/modules/ROOT/pages/cli-app-icons.adoc[cli-app-icons.adoc].
+Architecture: link:https://github.com/FreeCLI/shell-architecture/blob/main/docs/modules/ROOT/pages/devcentr-terminal-manager.adoc[devcentr-terminal-manager.adoc].
+CLI icons on tab chrome: link:https://github.com/FreeCLI/shell-architecture/blob/main/docs/modules/ROOT/pages/cli-app-icons.adoc[cli-app-icons.adoc].
 
 
 == Nested zones (contained tiling)
@@ -151,7 +151,7 @@ Optional composition: embed a **tiling / zone manager** inside the dedicated Ope
 ----
 
 HCI pattern: link:https://github.com/HCI-Nerdz/docs/blob/main/docs/modules/ROOT/pages/contained-tiling.adoc[contained-tiling].
-OSO product: link:https://github.com/openshellorg/shell-architecture/blob/main/docs/modules/ROOT/pages/nested-tiling-zones.adoc[nested-tiling-zones.adoc].
+FreeCLI product: link:https://github.com/FreeCLI/shell-architecture/blob/main/docs/modules/ROOT/pages/nested-tiling-zones.adoc[nested-tiling-zones.adoc].
 == Session re-association / thumbnail handshake
 
 Users re-associate **individual sessions** or a **whole multi-tab UI** with another process. The handshake sends **registration** info; the managing UI is typically a **subscriber**, not the sole owner of session processes.
@@ -211,7 +211,7 @@ v0 ASCII (association model):
      +----------------------------+
 ----
 
-Full protocol sketch: link:https://github.com/openshellorg/shell-architecture/blob/main/docs/modules/ROOT/pages/session-association.adoc[session-association.adoc] in `shell-architecture`. Stub types: `source/openterminal/association.d` (no IPC yet).
+Full protocol sketch: link:https://github.com/FreeCLI/shell-architecture/blob/main/docs/modules/ROOT/pages/session-association.adoc[session-association.adoc] in `shell-architecture`. Stub types: `source/openterminal/association.d` (no IPC yet).
 
 == Mapping to stack
 
@@ -233,11 +233,11 @@ Full protocol sketch: link:https://github.com/openshellorg/shell-architecture/bl
 | Whole-UI DPI
 | `dew.scale` / `App.contentScale`
 
-| Open Shell top bar
+| Plus Shell top bar
 | Host-chrome negotiation hooks (same capability catalog as WT fork)
 
 | Env-refresh (near term)
-| Remains on `openshellorg/terminal` until parity
+| Remains on `FreeCLI/terminal` until parity
 
 | Association / thumbs IPC
 | Spec first (`session-association`); implement later (shm thumbs TBD)

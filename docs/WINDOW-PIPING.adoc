@@ -13,7 +13,7 @@ The **canonical product seed** is the 2026-08-28 user clarification documented i
 
 * `AMDphreak/` (incl. `activity-map-dlangui`, `multimux`, `project-plans`, `docs`, GUI apps)
 * `dlang-supplemental/` (incl. `dlang-gui-samples`, `opentui-d`, `project-plans`, `dew`, `dui`)
-* `openshellorg/` (incl. `shell-architecture`, `project-plans`, `open-shell`, `.forks/terminal`)
+* `FreeCLI/` (incl. `shell-architecture`, `project-plans`, `plush`, `.forks/terminal`)
 * `HCI-Nerdz/` (incl. `piles`, `pipeline-composer`, `project-plans`)
 * `Desktop-Tooling/activity-map-shell` (Electron reference)
 * `Z:\code\MEMORIES.md`

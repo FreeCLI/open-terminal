@@ -1,6 +1,6 @@
 name "open-terminal"
-description "OpenShellOrg terminal host -- multi-mode layouts + association registry (scaffold)"
-authors "OpenShellOrg"
+description "FreeCLI terminal host -- multi-mode layouts + association registry (scaffold)"
+authors "FreeCLI"
 license "MIT"
 targetType "executable"
 targetPath "bin"

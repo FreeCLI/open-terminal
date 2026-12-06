@@ -4,7 +4,7 @@
 == One-line
 
 **Ready to spike a pane** (pty + vt + dew window showing cells).
-**Not** prime-time to replace Windows Terminal or ship full Open Shell host chrome.
+**Not** prime-time to replace Windows Terminal or ship full Plus Shell host chrome.
 
 == Component table
 
@@ -64,5 +64,5 @@
 . Attach `pty-d` + spawn shell; feed emulator; resize.
 . Index window (tabs only) controlling session window focus.
 . Thumbnail grid slice.
-. Open Shell host-bar negotiation hooks.
+. Plus Shell host-bar negotiation hooks.
 . Env-refresh widgets -- only after basics; keep WT fork until then.

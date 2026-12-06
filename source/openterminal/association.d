@@ -1,7 +1,7 @@
 /**
  * Session association / thumbnail handshake + layout mode enum.
  *
- * Spec: openshellorg/shell-architecture session-association.adoc
+ * Spec: FreeCLI/shell-architecture session-association.adoc
  * Transport: in-process registry in registry.d (IPC stub later).
  */
 module openterminal.association;
