@@ -35,7 +35,7 @@ configuration "spike-pane" {
 	dependency "dew" path="../../dlang-supplemental/dew"
 	subConfiguration "dew" "gpu"
 	dependency "glfw-d" version="~>1.1.2"
-	dependency "tgc" version="~>0.1.1"
+	dependency "tgc" version="~>0.2.0"
 }
 
 configuration "spike-pty" {
