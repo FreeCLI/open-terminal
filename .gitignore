@@ -23,7 +23,7 @@
 **/.dub/
 !assets/
 !assets/**
-!help.sdl
+!help.kdl
 
 !/.github/
 !/.github/workflows/
